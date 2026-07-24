@@ -1,0 +1,28 @@
+El problema real que está escondido en esas 5,000 filas es una trampa de interpretación.
+
+¿Cuál es la trampa que debes observar en los datos?
+Cuando miras ese archivo gigante, tus ojos ven 5,000 líneas y 
+puedes pensar que tienes muchísima información única, pero en realidad los números
+te están mintiendo.
+
+Estás contando "suerte", no realidad: Si cuentas cuántas veces aparece el Aula A-101 o el Ing.
+García en el archivo, te va a dar un número altísimo (por ejemplo, 1,500 veces).
+Pero eso no significa que el profesor trabaje 1,500 horas ni que el aula sea gigante.
+Lo único que significa es que la computadora, al armar el archivo al azar, combinó a los
+estudiantes con ese profesor y esa aula muchas veces.
+
+El peligro de mezclar lo fijo con lo que cambia: En cada fila tienes datos que
+nunca cambian (como el email del profesor o el departamento) pegados al lado de datos
+que cambian todo el tiempo (como si un alumno pagó o usó tarjeta). Si intentas analizar los
+pagos, el sistema te obliga a arrastrar toda esa repetición innecesaria del profesorado,
+lo que infla los datos y te da una visión distorsionada de la realidad de la escuela.
+
+El desafío al analizar este tipo de archivos es darte
+cuenta de que la cantidad de filas engaña:
+un mismo dato repetido 1,000 veces no es un dato nuevo, es una misma verdad
+contada 1,000 veces.
+
+#Pasos a Solucionar
+1. Separar las Tablas en Sus Partes
+2. Normalizarlas, Eliminando duplicados
+3. Enviar los Datos a SQL Server
